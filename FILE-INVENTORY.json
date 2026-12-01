@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01-Website-Source/dist/cover-player-v2.jpg",
+    "bytes": 575843,
+    "modified": "2026-11-12T12:27:09.209808-05:00",
+    "sha256": "dd97a7023efa72d55447d6b680e564d44108d5f242aa3427fa31c8797e348fbb"
+  },
+  {
+    "file": "01-Website-Source/dist/index.html",
+    "bytes": 12686868,
+    "modified": "2026-11-12T12:27:09.273461-05:00",
+    "sha256": "69d2fd90c91cde53262a8c3e125f9bcf1d017d0bafe71c2887a16dab33579992"
+  },
+  {
+    "file": "01-Website-Source/dist/strip-layouts.js",
+    "bytes": 4990,
+    "modified": "2026-11-10T10:09:09.202341-05:00",
+    "sha256": "1b243a21a853e7d72438fe880bcf323ac975cfecfaac947f6bf088918603bcad"
+  },
+  {
+    "file": "01-Website-Source/dist/beta.html",
+    "bytes": 14938207,
+    "modified": "2026-11-10T11:44:31.887754-05:00",
+    "sha256": "e8b2a166db0ab7740c2ac3fc0f0e53d32ce1457361b08eb0588dc906556f1f07"
+  },
+  {
+    "file": "01-Website-Source/.openai/hosting.json",
+    "bytes": 106,
+    "modified": "2026-11-05T21:30:02.376437-05:00",
+    "sha256": "b18756dfb7d1317667cf95ac6d47b31d50cdef2d5e1754cbc7fe2d0f714aaa30"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_horizontal_wrap.blend1",
+    "bytes": 1805027,
+    "modified": "2026-11-03T22:45:26.349423-05:00",
+    "sha256": "9287d1eb40c337d6e57114a133804539725cf345244dfdc97e1c036e7d850801"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_aligned.html",
+    "bytes": 10242679,
+    "modified": "2026-11-05T20:28:57.357749-05:00",
+    "sha256": "3129655853f8efbe6582b3ab2bbff38663146833b512856430a19a3320cac0a0"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_english.html",
+    "bytes": 7191406,
+    "modified": "2026-11-03T22:58:38.227762-05:00",
+    "sha256": "45fa14399da91c4428e772b0c4f0d6d8e9663c0aa9dbc3749bc940affa5455ce"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation.zip",
+    "bytes": 3910549,
+    "modified": "2026-11-03T22:48:34.974449-05:00",
+    "sha256": "636b498a0fce1672f86cb7e7fddbd8a189b45bc875c96ec6a19df2317c54b03c"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_english.zip",
+    "bytes": 3910658,
+    "modified": "2026-11-03T22:58:38.537070-05:00",
+    "sha256": "832ce320926728fa05ca04cfe30aa38c52ebba455887925a7f2cc9795ceb7383"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_detailed.html",
+    "bytes": 7195018,
+    "modified": "2026-11-05T19:41:28.003042-05:00",
+    "sha256": "0707ac6068663271b92aa7b2948ba66d5a4715c9844abcccd3367a9875974ef1"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_impact.html",
+    "bytes": 10431352,
+    "modified": "2026-11-05T20:36:19.245678-05:00",
+    "sha256": "cf7f3cd3d99665eee927d53e9ff3625dceb5a9b767c324f7fa91fbb7f08b76b3"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/make_presentation.py",
+    "bytes": 2480,
+    "modified": "2026-11-03T22:48:34.127191-05:00",
+    "sha256": "d00acf976fcda7fc8304de5fde064c55d252ecfeaa31284f6ef6757f9819302a"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_english.glb",
+    "bytes": 2602320,
+    "modified": "2026-11-03T22:58:38.240889-05:00",
+    "sha256": "8c76af4fc8ec78facfdf39f2a6b3ff962418414ecd94bf503775d486936c16c7"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation.glb",
+    "bytes": 2601884,
+    "modified": "2026-11-03T22:47:49.897742-05:00",
+    "sha256": "4d05a106d0155661c1d9d975dd2b9e4e01e700dc2110427d354872337aedcae9"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/presentation_meshes.json",
+    "bytes": 12692397,
+    "modified": "2026-11-03T22:47:50.248411-05:00",
+    "sha256": "752b71cb7e9877c38f344ca2f9cffa3750f0f6386c68b82804417eb8f9fbf91f"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/pani_knee.glb",
+    "bytes": 1715248,
+    "modified": "2026-11-03T22:01:02.506845-05:00",
+    "sha256": "9281c27b3ac59d49962a8eda043db6214087d215a1af68bd82b7ecb40a643494"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_assembly.html",
+    "bytes": 9703082,
+    "modified": "2026-11-05T20:21:54.713006-05:00",
+    "sha256": "628b68316668721ac0ee05c20ddd798e2252c6a561b24c63f026bdef4e11d38c"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_soccer_impact_detailed.html",
+    "bytes": 10437543,
+    "modified": "2026-11-05T21:27:16.922451-05:00",
+    "sha256": "7877d164472cfeeba77c274a06450b6f3f0be37f516bb453db49f6ff87ba9978"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_multi_angle_wrap.blend",
+    "bytes": 1733215,
+    "modified": "2026-11-03T22:38:30.720881-05:00",
+    "sha256": "769afc1ada695465edd24b0cb35b82b8e50e264da58961bf9294ee866ad77d2e"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_real_scan.html",
+    "bytes": 9699995,
+    "modified": "2026-11-05T20:20:24.842777-05:00",
+    "sha256": "193589b94794d49401d8d2d20574372c5e918af95245d7f7e5d4a40bae348946"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/Untitled.blend",
+    "bytes": 96129,
+    "modified": "2026-11-06T21:41:44.942887-05:00",
+    "sha256": "a50edf2573dab868e177c5ae8322b9f3d34bc0fab88a0e4b9d948ba875925d37"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/viewer.html",
+    "bytes": 4830073,
+    "modified": "2026-11-03T22:01:02.574288-05:00",
+    "sha256": "413d0249a94a3b205256613237fe61468928aec65b361b88dc9488999b3fb52a"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/build_model.py",
+    "bytes": 10543,
+    "modified": "2026-11-03T22:01:02.309381-05:00",
+    "sha256": "68583e52442e84c1f501a17cc8581684ec7eff1b726b60d03635f11f3148f3f4"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/style_english.py",
+    "bytes": 3500,
+    "modified": "2026-11-03T22:58:37.774148-05:00",
+    "sha256": "ef368e64fd2afa3f7411b102ef67964afa740c41ad3906e19ccfde1b14c64a33"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/README.txt",
+    "bytes": 660,
+    "modified": "2026-11-03T22:01:02.575274-05:00",
+    "sha256": "f51e8b717367c367310510f6855969cac8fac75877ee02dc3c5a4752ea88165a"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_full_wrap.blend",
+    "bytes": 1282400,
+    "modified": "2026-11-03T22:36:10.703526-05:00",
+    "sha256": "62e8410fd1b29c4a3e4209923d45112f956ba9665c86c8c9bec17e028d4d0266"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_with_notes.html",
+    "bytes": 10427256,
+    "modified": "2026-11-05T20:32:28.976693-05:00",
+    "sha256": "d71e8d1fc09ad7059570823ce079fcf7c6536cc03080b82da811b565cf2a6528"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/pani_knee_3D.zip",
+    "bytes": 2198880,
+    "modified": "2026-11-03T22:01:15.191150-05:00",
+    "sha256": "6149af1e72dd9c0afcac0deed8b740c8bee1d66d93f8d8c5bc73512d7af1ad34"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_horizontal_wrap.blend",
+    "bytes": 1804521,
+    "modified": "2026-11-03T23:05:41.089118-05:00",
+    "sha256": "f863bd359c66edb66943e02e311fa4dc41b7ca588ed1116a3410c5cc224826c3"
+  },
+  {
+    "file": "03-Modeling-and-Earlier-Versions/knee_presentation_soccer_impact.html",
+    "bytes": 10433360,
+    "modified": "2026-11-05T21:02:23.082136-05:00",
+    "sha256": "fa41d8ebed01fea107d1eee53277059032be95472713cd7cc39b8c55abc45729"
+  },
+  {
+    "file": "02-Standalone-and-User-Variants/Documents-export.html",
+    "bytes": 28408526,
+    "modified": "2026-11-12T12:27:44.055452-05:00",
+    "sha256": "7f19023552030deceda2e1d3f2420bc29980b0bd1fde76011fe2b2b00a37454f"
+  },
+  {
+    "file": "02-Standalone-and-User-Variants/AS-Computer-Science-version.html",
+    "bytes": 28409334,
+    "modified": "2026-11-12T21:40:16.517589-05:00",
+    "sha256": "cd9437591148ed72abc5f17caf29ab61343c4e773123dadbbb9a71548d9a4532"
+  },
+  {
+    "file": "02-Standalone-and-User-Variants/College-Application-version.html",
+    "bytes": 28409334,
+    "modified": "2026-11-12T21:40:16.517589-05:00",
+    "sha256": "cd9437591148ed72abc5f17caf29ab61343c4e773123dadbbb9a71548d9a4532"
+  },
+  {
+    "file": "02-Standalone-and-User-Variants/College-Application-early-presentation.html",
+    "bytes": 7191406,
+    "modified": "2026-11-03T22:58:38.215999-05:00",
+    "sha256": "45fa14399da91c4428e772b0c4f0d6d8e9663c0aa9dbc3749bc940affa5455ce"
+  }
+]
